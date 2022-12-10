@@ -18,10 +18,10 @@
 ---|
 
 ## Get Your Env Variables
-[https://te.legra.ph/file/b5dbc9914fc86e3bbb94c.jpg](https://github.com/Dra-Sama/mangabot/wiki/Env-Variables)
+<p align="center"><a href="https://github.com/Dra-Sama/mangabot/wiki/Env-Variables"> <img src="https://te.legra.ph/file/b5dbc9914fc86e3bbb94c.jpg"/></a></p>
 
 
-## Deploy
+## Heroku
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 
 ━━━━━━━━━━━━━━━━━━━━
